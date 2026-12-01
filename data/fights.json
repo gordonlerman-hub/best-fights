@@ -1,6 +1,21 @@
 {
   "fights": [
     {
+      "id": "185",
+      "fighter1": "Elijah Smith",
+      "fighter2": "Davey Grant",
+      "event": "UFC Fight Night: Cortes-Acosta vs Walker",
+      "year": 2026,
+      "sport": "mma",
+      "ending": "KO (punches), round 1",
+      "endingCategory": "ko",
+      "duration": "1:00",
+      "durationMinutes": 1.0,
+      "scheduledRounds": 3,
+      "watchUrl": "https://www.youtube.com/watch?v=zl5P-TshcjU",
+      "watchLabel": "Watch on YouTube"
+    },
+    {
       "id": "184",
       "fighter1": "John Mitchell",
       "fighter2": "Shoaib Yousaf",
@@ -2651,7 +2666,7 @@
     }
   ],
   "meta": {
-    "count": 177,
+    "count": 178,
     "note": "Winner intentionally omitted. Duration is in-ring elapsed time only (no corner breaks). Verified against Wikipedia and official fight records where possible."
   }
 }
